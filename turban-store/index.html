@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Turban House | Wholesale &amp; Retail Turbans — Infinite Quantity</title>
+  <meta name="description" content="Premium Wholesale &amp; Retail Turban Suppliers. Best quality Nilla Ghoda, Full Voil, Rubia, Rubia with Chemical, and Full Voil with Chemical turbans in infinite quantity as per demand." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Wholesale &amp; Retail Turban Suppliers &bull; <strong>Infinite Quantity Available on Demand</strong></span>
+      <span>100% Quality Assured &bull; Fast Dispatch</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">RT</span>
+        <span class="brand-text">
+          <span class="brand-name">Royal Turban House</span>
+          <span class="brand-sub">Wholesale &amp; Retail</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#qualities" class="nav-link">Turban Qualities</a>
+        <a href="#calculator" class="nav-link">Price Calculator</a>
+        <a href="#wholesale" class="nav-link">Wholesale &amp; Retail</a>
+        <a href="#contact" class="nav-link">Order / Contact</a>
+        <button type="button" class="btn btn-gold cart-btn" id="openCartBtn">
+          Order List (<span id="cartCount">0</span>)
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-pill">Best Quality &bull; Infinite Quantity on Demand</span>
+          <h1>Premium Turbans at <span class="text-gold">Wholesale &amp; Retail</span> Prices</h1>
+          <p class="hero-desc">
+            We supply the finest traditional and modern turban fabrics — <strong>Nilla Ghoda</strong>, <strong>Full Voil</strong>, <strong>Rubia</strong>, <strong>Rubia with Chemical</strong>, and <strong>Full Voil with Chemical</strong>. Whether you need a single turban or bulk/infinite quantity for weddings, institutions, or retail shops, we deliver unmatched quality.
+          </p>
+          <div class="hero-actions">
+            <a href="#calculator" class="btn btn-primary btn-lg">Calculate Wholesale / Retail Price</a>
+            <a href="#qualities" class="btn btn-outline btn-lg">Explore 5 Qualities</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>5</strong>
+              <span>Signature Qualities</span>
+            </div>
+            <div>
+              <strong>Infinite</strong>
+              <span>Stock on Demand</span>
+            </div>
+            <div>
+              <strong>2 Modes</strong>
+              <span>Wholesale &amp; Retail</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-badge">Direct Mill &amp; Showroom Supply</div>
+          <h3>Available Qualities</h3>
+          <ul class="quality-preview-list">
+            <li><span>Nilla Ghoda</span><strong>Classic &amp; Crisp</strong></li>
+            <li><span>Full Voil</span><strong>Ultra-Light &amp; Soft</strong></li>
+            <li><span>Rubia</span><strong>Rich Grip &amp; Texture</strong></li>
+            <li><span>Rubia with Chemical</span><strong>Firm &amp; Structured</strong></li>
+            <li><span>Full Voil with Chemical</span><strong>Light + Crisp Finish</strong></li>
+          </ul>
+          <a href="#contact" class="btn btn-gold btn-full">Request Bulk / Retail Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qualities Section -->
+    <section class="section" id="qualities">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Collection</span>
+          <h2>5 Signature Turban Qualities</h2>
+          <p>Switch between Retail and Wholesale views to see pricing per piece. Infinite quantity available for every quality.</p>
+        </div>
+
+        <div class="mode-switch-bar">
+          <button type="button" class="mode-btn active" data-mode="retail">Retail Prices (1–9 Pcs)</button>
+          <button type="button" class="mode-btn" data-mode="wholesale">Wholesale Prices (10+ / Infinite Pcs)</button>
+        </div>
+
+        <div class="cards-grid" id="qualitiesGrid">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Price & Quantity Calculator -->
+    <section class="section section-alt" id="calculator">
+      <div class="container calc-grid">
+        <div class="calc-info">
+          <span class="section-tag">Instant Estimate</span>
+          <h2>Wholesale &amp; Retail Price Calculator</h2>
+          <p>Select your preferred turban quality, length, and any quantity—from 1 piece to 10,000+ pieces. Wholesale rates automatically apply for 10 or more pieces.</p>
+          <ul class="calc-highlights">
+            <li>Custom lengths: 5m, 6m, 7m, 7.5m, and 8m</li>
+            <li>Infinite quantity fulfillment on demand</li>
+            <li>Direct addition to your Order List</li>
+          </ul>
+        </div>
+
+        <div class="calc-card">
+          <div class="form-group">
+            <label for="calcQuality">Turban Quality</label>
+            <select id="calcQuality"></select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="calcLength">Length (Meters)</label>
+              <select id="calcLength">
+                <option value="5">5 Meters</option>
+                <option value="6">6 Meters</option>
+                <option value="7" selected>7 Meters (Standard)</option>
+                <option value="7.5">7.5 Meters</option>
+                <option value="8">8 Meters</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="calcQty">Quantity (Pieces)</label>
+              <input type="number" id="calcQty" min="1" value="10" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="calcColor">Preferred Color / Shade</label>
+            <input type="text" id="calcColor" placeholder="e.g. Royal Blue, Maroon, Kesri, White, Assorted" value="Assorted / Custom" />
+          </div>
+
+          <div class="calc-results">
+            <div class="res-box">
+              <span>Pricing Tier</span>
+              <strong id="resTier">Wholesale</strong>
+            </div>
+            <div class="res-box">
+              <span>Rate / Piece</span>
+              <strong id="resRate">₹0</strong>
+            </div>
+            <div class="res-box">
+              <span>Estimated Total</span>
+              <strong id="resTotal">₹0</strong>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-full" id="addToCartBtn">Add to Order List</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wholesale & Retail Promise -->
+    <section class="section section-dark" id="wholesale">
+      <div class="container promise-grid">
+        <div>
+          <span class="section-tag tag-gold">Why Choose Us</span>
+          <h2>Infinite Quantity. Unmatched Quality.</h2>
+          <p class="promise-desc">
+            We understand that weddings, religious events, schools, and retail stores need reliable, consistent fabric. Our direct supply chain ensures you never run out of stock—no matter how large the order.
+          </p>
+        </div>
+        <div class="promise-cards">
+          <div class="promise-item">
+            <h3>Wholesale Supply</h3>
+            <p>Best factory-direct margins for shopkeepers, resellers, and bulk event organizers.</p>
+          </div>
+          <div class="promise-item">
+            <h3>Retail Friendly</h3>
+            <p>Buy single pieces with the same premium fabric quality and color fastness.</p>
+          </div>
+          <div class="promise-item">
+            <h3>Chemical &amp; Non-Chemical</h3>
+            <p>Choose soft natural drape or crisp chemical-treated finish as per your tying style.</p>
+          </div>
+          <div class="promise-item">
+            <h3>Unlimited Stock</h3>
+            <p>Infinite quantity available on demand with consistent dye lots.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Order Form -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">Place Your Order</span>
+          <h2>Wholesale &amp; Retail Inquiries</h2>
+          <p>Fill out the form to request a custom quote, book infinite bulk stock, or place a retail order. Our team will respond promptly.</p>
+          <div class="contact-highlights">
+            <div><strong>Order Types:</strong> Retail (1+ pc) &amp; Wholesale (Bulk / Infinite)</div>
+            <div><strong>Qualities:</strong> Nilla Ghoda, Full Voil, Rubia, Rubia with Chemical, Full Voil with Chemical</div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="orderForm" novalidate>
+          <h3>Send Order / Inquiry</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="custName">Full Name *</label>
+              <input type="text" id="custName" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="custPhone">Mobile Number *</label>
+              <input type="tel" id="custPhone" placeholder="10-digit mobile number" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="orderType">Order Type *</label>
+              <select id="orderType" required>
+                <option value="Wholesale">Wholesale (Bulk / Infinite Quantity)</option>
+                <option value="Retail">Retail (Personal / Small Order)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="custCity">City / State *</label>
+              <input type="text" id="custCity" placeholder="e.g. Amritsar, Ludhiana, Delhi" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="orderNotes">Order Details (Quality, Length, Quantity, Colors)</label>
+            <textarea id="orderNotes" rows="3" placeholder="Mention your required turban quality, meters, and quantity..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Submit Order Inquiry</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Order List Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Your Turban Order List</h3>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="Close order list">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Your order list is empty. Add turbans from the collection or calculator.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Estimated Total:</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+      <button type="button" class="btn btn-gold btn-full" id="proceedOrderBtn">Proceed to Order Form</button>
+    </div>
+  </aside>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Royal Turban House. Wholesale &amp; Retail Turban Suppliers.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
