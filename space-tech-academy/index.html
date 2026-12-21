@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CosmosTech Academy | Learn Space &amp; Space Technologies</title>
+  <meta name="description" content="Interactive educational website teaching space science, rocket propulsion, satellites, orbital mechanics, and space technologies using HTML, CSS, and JavaScript." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#home" class="brand">
+        <span class="brand-icon" aria-hidden="true">&#128640;</span>
+        <span class="brand-text">
+          <span class="brand-name">CosmosTech</span>
+          <span class="brand-sub">Space &amp; Tech Academy</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#lessons" class="nav-link">Lessons</a>
+        <a href="#simulator" class="nav-link">Orbit Simulator</a>
+        <a href="#timeline" class="nav-link">Timeline</a>
+        <a href="#quiz" class="nav-link">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-pill">Interactive STEM Learning</span>
+          <h1>Explore <span class="text-gradient">Space &amp; Technologies</span></h1>
+          <p class="hero-desc">
+            Learn how rockets escape Earth's gravity, how satellites power global communication, and how AI, robotics, and next-gen telescopes unlock the universe.
+          </p>
+          <div class="hero-actions">
+            <a href="#lessons" class="btn btn-primary btn-lg">Start Learning</a>
+            <a href="#simulator" class="btn btn-outline btn-lg">Try Orbit Simulator</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>4</strong><span>Core Modules</span></div>
+            <div><strong>Live</strong><span>Orbit Simulator</span></div>
+            <div><strong>5-Q</strong><span>Knowledge Quiz</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="orbit-card">
+            <div class="orbit-ring">
+              <div class="planet"></div>
+              <div class="satellite" title="Satellite in Orbit"></div>
+            </div>
+            <div class="orbit-caption">
+              <strong>Low Earth Orbit (LEO)</strong>
+              <span>~400 km altitude &bull; ~7.67 km/s</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lessons Section -->
+    <section class="section" id="lessons">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Curriculum</span>
+          <h2>Space &amp; Technology Modules</h2>
+          <p>Filter by topic to explore the science and engineering behind modern space exploration.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist">
+          <button type="button" class="filter-btn active" data-filter="all">All Topics</button>
+          <button type="button" class="filter-btn" data-filter="rockets">Rockets &amp; Propulsion</button>
+          <button type="button" class="filter-btn" data-filter="satellites">Satellites &amp; Orbits</button>
+          <button type="button" class="filter-btn" data-filter="robotics">AI &amp; Robotics</button>
+          <button type="button" class="filter-btn" data-filter="telescopes">Deep Space</button>
+        </div>
+
+        <div class="cards-grid" id="lessonsGrid">
+          <article class="card" data-category="rockets">
+            <span class="card-badge">Rockets &amp; Propulsion</span>
+            <h3>How Rockets Work</h3>
+            <p>Rockets operate on Newton's Third Law: expelling high-speed exhaust downward pushes the rocket upward, even in the vacuum of space.</p>
+            <ul class="card-list">
+              <li><strong>Liquid &amp; Solid Fuel:</strong> Oxidizer + fuel combustion</li>
+              <li><strong>Multi-Stage Design:</strong> Drops empty tanks to save mass</li>
+              <li><strong>Reusable Boosters:</strong> Landings cut launch costs</li>
+            </ul>
+          </article>
+
+          <article class="card" data-category="satellites">
+            <span class="card-badge">Satellites &amp; Orbits</span>
+            <h3>Satellites, GPS &amp; Orbits</h3>
+            <p>Satellites stay in orbit by balancing forward speed with gravity—constantly falling around the Earth without hitting it.</p>
+            <ul class="card-list">
+              <li><strong>LEO (160–2,000 km):</strong> ISS, Earth imaging, internet</li>
+              <li><strong>MEO (~20,200 km):</strong> GPS &amp; navigation constellations</li>
+              <li><strong>GEO (35,786 km):</strong> Weather &amp; TV broadcasting</li>
+            </ul>
+          </article>
+
+          <article class="card" data-category="robotics">
+            <span class="card-badge">AI &amp; Robotics</span>
+            <h3>Rovers &amp; Space Robotics</h3>
+            <p>Because radio signals take minutes to reach Mars, rovers use onboard AI to navigate hazards, drill rocks, and analyze samples autonomously.</p>
+            <ul class="card-list">
+              <li><strong>Autonomous Navigation:</strong> Stereo cameras + hazard avoidance</li>
+              <li><strong>Robotic Arms:</strong> Sample collection &amp; spectrometers</li>
+              <li><strong>RTG Power:</strong> Nuclear batteries for dust-storm survival</li>
+            </ul>
+          </article>
+
+          <article class="card" data-category="telescopes">
+            <span class="card-badge">Deep Space</span>
+            <h3>Space Telescopes &amp; Optics</h3>
+            <p>Observatories in space avoid Earth's atmospheric blur, capturing infrared and ultraviolet light from the earliest galaxies.</p>
+            <ul class="card-list">
+              <li><strong>Segmented Mirrors:</strong> Gold-coated beryllium for infrared</li>
+              <li><strong>Lagrange Points (L2):</strong> Stable thermal environment</li>
+              <li><strong>Spectroscopy:</strong> Detecting exoplanet atmospheres</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Orbit Simulator -->
+    <section class="section section-alt" id="simulator">
+      <div class="container sim-grid">
+        <div class="sim-info">
+          <span class="section-tag">Interactive Lab</span>
+          <h2>Orbital Velocity &amp; Escape Simulator</h2>
+          <p>Select a celestial body and adjust orbital altitude to see how gravity and distance affect orbital speed and period.</p>
+          <div class="sim-note">
+            <strong>Physics Formula:</strong> \(v = \sqrt{\frac{GM}{R + h}}\) — Higher altitude means lower orbital speed and a longer orbital period.
+          </div>
+        </div>
+
+        <div class="sim-card">
+          <div class="form-group">
+            <label for="simBody">Celestial Body</label>
+            <select id="simBody">
+              <option value="earth">Earth (Radius: 6,371 km)</option>
+              <option value="moon">Moon (Radius: 1,737 km)</option>
+              <option value="mars">Mars (Radius: 3,390 km)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="simAlt">Orbital Altitude: <strong id="simAltLabel">400 km</strong></label>
+            <input type="range" id="simAlt" min="150" max="36000" step="50" value="400" />
+            <div class="range-scale">
+              <span>150 km (LEO)</span>
+              <span>18,000 km</span>
+              <span>36,000 km (GEO)</span>
+            </div>
+          </div>
+
+          <div class="sim-results">
+            <div class="res-box">
+              <span>Orbital Velocity</span>
+              <strong id="resVel">7.67 km/s</strong>
+            </div>
+            <div class="res-box">
+              <span>Orbital Period</span>
+              <strong id="resPeriod">92.6 min</strong>
+            </div>
+            <div class="res-box">
+              <span>Escape Velocity</span>
+              <strong id="resEscape">10.85 km/s</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="section" id="timeline">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">History</span>
+          <h2>Key Space Technology Milestones</h2>
+        </div>
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <span class="t-year">1957</span>
+            <div>
+              <h3>Sputnik 1</h3>
+              <p>First artificial Earth satellite, launching the Space Age.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="t-year">1969</span>
+            <div>
+              <h3>Apollo 11</h3>
+              <p>First crewed Moon landing powered by the Saturn V rocket.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="t-year">1990</span>
+            <div>
+              <h3>Hubble Space Telescope</h3>
+              <p>Revolutionized astronomy with deep-space optical imaging.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="t-year">2015–Present</span>
+            <div>
+              <h3>Reusable Rockets &amp; JWST</h3>
+              <p>Vertical-landing boosters and infrared deep-universe observatories.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="section section-alt" id="quiz">
+      <div class="container quiz-container">
+        <div class="section-header">
+          <span class="section-tag">Test Yourself</span>
+          <h2>Space &amp; Tech Quick Quiz</h2>
+          <p>Check your understanding of rockets, orbits, and space technology.</p>
+        </div>
+
+        <div class="quiz-card" id="quizCard">
+          <div class="quiz-progress">Question <span id="qNum">1</span> of <span id="qTotal">5</span></div>
+          <h3 id="qText">Loading question...</h3>
+          <div class="quiz-options" id="qOptions"></div>
+          <p class="quiz-feedback" id="qFeedback"></p>
+          <button type="button" class="btn btn-primary" id="nextQBtn" style="display: none;">Next Question</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> CosmosTech Academy &bull; Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
